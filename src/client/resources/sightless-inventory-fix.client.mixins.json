@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "yochups.blindfix.client.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": [
+		"BlindRendererAccessor",
+		"KnowledgeTrackerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "sightless-inventory-fix",
+	"version": "${version}",
+	"name": "Sightless Inventory Fix",
+	"description": "Restores normal inventory rendering whenever Sightless is toggled off.",
+	"authors": [
+		"yochups"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/blind_minecraft"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sightless-inventory-fix/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"yochups.blindfix.SightlessInventoryFix"
+		]
+	},
+	"mixins": [
+		{
+			"config": "sightless-inventory-fix.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"blindmod": ">=1.0.0"
+	}
+}
